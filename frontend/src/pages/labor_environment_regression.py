@@ -14,7 +14,7 @@ def show_labor_environment_regression():
     
     try:
         # 新しいデータファイルを読み込み
-        df = pd.read_csv('/home/user1/dev/ssdse-analysis-app/data/FEH_00200502.csv', 
+        df = pd.read_csv('../../../data/FEH_00200502.csv', 
                         skiprows=12, encoding='shift_jis')
         
         # 必要な列を抽出・リネーム
@@ -41,7 +41,7 @@ def show_labor_environment_regression():
         df_clean['salary_ratio'] = df_clean['salary_female'] / df_clean['salary_male']  # 給与格差率
         
         # 既存データから出生率を取得（SSDSE-E-2025.csv）
-        birth_df = pd.read_csv('/home/user1/dev/ssdse-analysis-app/data/SSDSE-E-2025.csv', skiprows=2, encoding='shift_jis')
+        birth_df = pd.read_csv('../../../data/SSDSE-E-2025.csv', skiprows=2, encoding='shift_jis')
         
         # 都道府県名をキーにマージ
         prefecture_map = {

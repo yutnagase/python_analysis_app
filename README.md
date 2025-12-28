@@ -37,7 +37,7 @@
 ## プロジェクト構成
 
 ```
-ssdse-analysis-app/
+python_analysis_app/
 ├── backend/
 │   ├── src/
 │   │   ├── api/
@@ -58,7 +58,7 @@ ssdse-analysis-app/
 │   │   │   ├── labor_environment_regression.py    # 労働環境回帰分析
 │   │   │   ├── aging_gdp_analysis.py      # 高齢化・GDP分析
 │   │   │   ├── birth_migration_analysis.py        # 出生率・人口移動分析
-│   │   │   └── birth_migration_analysis_excluding_tokyo.py  # 東京除外版
+│   │   │   └── birth_migration_no_tokyo.py  # 東京除外版
 │   │   ├── components/
 │   │   │   └── charts.py                  # グラフコンポーネント
 │   │   └── app.py                        # メインアプリ
@@ -111,7 +111,7 @@ ssdse-analysis-app/
 
 ```bash
 git clone <repository-url>
-cd ssdse-analysis-app
+cd python_analysis_app
 ```
 
 ### 2. バックエンドのセットアップ
@@ -121,6 +121,7 @@ cd backend
 python -m venv .venv
 source .venv/bin/activate  # Linux/Mac
 # .venv\Scripts\activate  # Windows
+pip install --upgrade pip
 pip install -r requirements.txt
 ```
 

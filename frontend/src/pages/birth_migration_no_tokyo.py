@@ -3,7 +3,7 @@ import requests
 import pandas as pd
 from components.charts import ChartComponents
 
-def show_birth_migration_analysis_excluding_tokyo():
+def show_birth_migration_no_tokyo():
     st.title("出生率と社会増減率の関連性分析（東京除外）")
     st.write("合計特殊出生率と社会増減率（人口千人当たり）の関係を分析します。（東京都を除外）")
     
